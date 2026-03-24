@@ -1,0 +1,36 @@
+{
+  "name": "email-editor",
+  "version": "1.0.0",
+  "description": "A modern drag-and-drop email editor built with Vue.js and Tailwind CSS",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest",
+    "test:ui": "vitest --ui",
+    "lint": "eslint src --ext .vue,.js",
+    "lint:fix": "eslint src --ext .vue,.js --fix",
+    "format": "prettier --write src",
+    "format:check": "prettier --check src"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "vue-draggable-plus": "^0.3.5",
+    "axios": "^1.6.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.0.11",
+    "tailwindcss": "^3.4.1",
+    "postcss": "^8.4.33",
+    "autoprefixer": "^10.4.17",
+    "vitest": "^1.0.4",
+    "@vue/test-utils": "^2.4.3",
+    "happy-dom": "^12.10.3",
+    "eslint": "^8.56.0",
+    "eslint-plugin-vue": "^9.20.0",
+    "prettier": "^3.1.1"
+  }
+}
